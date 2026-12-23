@@ -24,6 +24,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ApprovalTests.Xunit2", "App
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApprovalTests.NUnit3", "ApprovalTests.NUnit3\ApprovalTests.NUnit3.csproj", "{33F31A8B-82DC-4450-9F67-8C707364E894}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApprovalTests.Xunit3", "ApprovalTests.Xunit3\ApprovalTests.Xunit3.csproj", "{2D6E5F22-570F-4DC3-9A9C-A4D36C26B4E7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -58,6 +60,10 @@ Global
 		{33F31A8B-82DC-4450-9F67-8C707364E894}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{33F31A8B-82DC-4450-9F67-8C707364E894}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{33F31A8B-82DC-4450-9F67-8C707364E894}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D6E5F22-570F-4DC3-9A9C-A4D36C26B4E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D6E5F22-570F-4DC3-9A9C-A4D36C26B4E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D6E5F22-570F-4DC3-9A9C-A4D36C26B4E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D6E5F22-570F-4DC3-9A9C-A4D36C26B4E7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

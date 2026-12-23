@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="JunitXml.TestLogger" Version="8.1.0" />
+      <PackageReference Include="xunit.v3" Version="4.0.4" />
+      <PackageReference Include="xunit.runner.visualstudio" Version="4.0.2" PrivateAssets="all" />
+      <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+      <ProjectReference Include="..\ApprovalTests\ApprovalTests.csproj" />
+      <ProjectReference Include="..\ApprovalUtilities\ApprovalUtilities.csproj" />
+    </ItemGroup>
+
+  <Import Project="$(ProjectDir)..\ApprovalTests\build\ApprovalTests.targets" />
+  <Import Project="$(ProjectDir)..\ApprovalTests\build\ApprovalTests.props" />
+  
+</Project>
