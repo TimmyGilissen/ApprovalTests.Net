@@ -9,7 +9,7 @@ public class XunitStackTraceNamerTest
         await AnAsyncMethod();
 
         Assert.Equal("XunitStackTraceNamerTest.AsyncTestApprovalName", name);
-        Assert.True(File.Exists($@"{sourcePath}\XunitStackTraceNamerTest.cs"));
+        Assert.True(File.Exists(Path.Combine(sourcePath, "XunitStackTraceNamerTest.cs")));
     }
 
     [Fact]
