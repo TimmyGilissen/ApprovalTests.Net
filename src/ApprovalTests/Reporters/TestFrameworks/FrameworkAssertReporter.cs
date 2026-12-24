@@ -9,7 +9,8 @@ public class FrameworkAssertReporter : FirstWorkingReporter
             MsTestReporter.INSTANCE,
             NUnit4Reporter.INSTANCE,
             NUnit3Reporter.INSTANCE,
-            XUnit2Reporter.INSTANCE)
+            XUnit2Reporter.INSTANCE,
+            XUnit3Reporter.INSTANCE)
     {
     }
 }
